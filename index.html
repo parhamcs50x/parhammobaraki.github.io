@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parham Mobaraki | پورتفولیو برنامه نویسی</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-code">&lt;/&gt;</span>
+                <span class="logo-text">Parham<span class="logo-highlight">Mobaraki</span></span>
+            </a>
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">خانه</a></li>
+                    <li><a href="#about" class="nav-link">درباره من</a></li>
+                    <li><a href="#skills" class="nav-link">مهارت‌ها</a></li>
+                    <li><a href="#portfolio" class="nav-link">نمونه کارها</a></li>
+                    <li><a href="#contact" class="nav-link">تماس</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home" class="mobile-link">🏠 خانه</a></li>
+            <li><a href="#about" class="mobile-link">👨‍💻 درباره من</a></li>
+            <li><a href="#skills" class="mobile-link">⚡ مهارت‌ها</a></li>
+            <li><a href="#portfolio" class="mobile-link">💼 نمونه کارها</a></li>
+            <li><a href="#contact" class="mobile-link">📞 تماس</a></li>
+            <li><button class="mobile-theme-toggle" id="mobileThemeToggle">
+                <i class="fas fa-moon"></i> تغییر تم
+            </button></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge">👨‍💻 برنامه نویس Full-Stack</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Parham Mobaraki</span>
+                </h1>
+                <h2 class="hero-subtitle">طراح و توسعه دهنده وب مدرن</h2>
+                <p class="hero-description">من با کدها زنده‌ام! هر خط کد یک داستان جدید می‌سازد. بیا با هم ایده‌هایت رو به واقعیت تبدیل کنیم.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="30">0</span>
+                        <span class="stat-label">پروژه موفق</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">سال تجربه</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">درصد رضایت</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        مشاهده نمونه کارها
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i class="fas fa-paper-plane"></i>
+                        شروع همکاری
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">portfolio.js</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code class="language-javascript">
+// پروژه‌های Parham Mobaraki
+const projects = [
+    {
+        name: "داشبورد مدیریت",
+        tech: ["React", "TypeScript", "Tailwind"],
+        status: "✅ تکمیل شده"
+    },
+    {
+        name: "منوی رستوران آنلاین",
+        tech: ["Next.js", "Node.js", "MongoDB"],
+        status: "🚀 در حال اجرا"
+    },
+    {
+        name: "اپلیکیشن موبایل",
+        tech: ["React Native", "Firebase"],
+        status: "⭐ منتشر شده"
+    }
+];
+
+function createAmazingWebsites() {
+    return "کدهای تمیز + طراحی خلاقانه = موفقیت!";
+}
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">01</span>
+                    <span class="title-text">درباره <span class="highlight">من</span></span>
+                </h2>
+                <p class="section-subtitle">از صفر تا صد وبسایت شما رو میسازم</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-image">
+                        <div class="floating-shape shape1"></div>
+                        <div class="floating-shape shape2"></div>
+                        <div class="about-image-content">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="about-info">
+                        <h3>ماجراجو در دنیای کدها 🚀</h3>
+                        <p>سلام! من پرهام مبارکی، برنامه‌نویس Full-Stack با بیش از ۳ سال تجربه در توسعه وب هستم. عاشق چالش‌های جدید و ساختن محصولات دیجیتال با کیفیت.</p>
+                        <p>تخصص اصلی من در React, Next.js و Node.js است اما همیشه در حال یادگیری تکنولوژی‌های جدید هستم.</p>
+                        
+                        <div class="about-quote">
+                            <i class="fas fa-quote-right"></i>
+                            <p>معتقدم هر پروژه یک شاهکار بالقوه است که منتظر خلق شدن است!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    <span class="title-text">مهارت‌های <span class="highlight">تخصصی</span></span>
+                </h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Front-End</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">React.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Next.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Tailwind CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Back-End</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="88"></div>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Express.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">REST APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>طراحی</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Figma</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="82"></div>
+                            </div>
+                            <span class="skill-percent">82%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Adobe XD</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="75"></div>
+                            </div>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Responsive</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="98"></div>
+                            </div>
+                            <span class="skill-percent">98%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">03</span>
+                    <span class="title-text">نمونه <span class="highlight">کارها</span></span>
+                </h2>
+                <p class="section-subtitle">۵ پروژه منتخب از کارهای اخیر</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge">🔥 پرطرفدار</span>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="دموی زنده">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="کد در گیت‌هاب">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                            <span>داشبورد مدیریت</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">داشبورد مدیریت پیشرفته</h3>
+                        <p class="project-description">پنل مدیریت کامل با نمودارهای Real-time، سیستم گزارش‌گیری و پنل مدیریت کاربران</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">Material-UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge new">🆕 جدید</span>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="دموی زنده">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="کد در گیت‌هاب">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder restaurant">
+                            <i class="fas fa-utensils"></i>
+                            <span>منوی رستوران</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">سیستم سفارش آنلاین رستوران</h3>
+                        <p class="project-description">وب‌اپلیکیشن کامل برای سفارش غذا با درگاه پرداخت، پیگیری سفارش و پنل مدیریت منو</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Socket.io</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge">🚀 استارتاپی</span>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="دموی زنده">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="کد در گیت‌هاب">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder ecommerce">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>فروشگاه</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">فروشگاه اینترنتی پوشاک</h3>
+                        <p class="project-description">فروشگاه کامل با سیستم هوشمند پیشنهاد محصول، سبد خرید و پنل مدیریت سفارشات</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge">📱 موبایل</span>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="دموی زنده">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="کد در گیت‌هاب">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder mobile">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>اپلیکیشن</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">اپلیکیشن مدیریت پروژه</h3>
+                        <p class="project-description">برنامه موبایل برای مدیریت تیمی پروژه‌ها با قابلیت Chat، File Sharing و Timeline</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Redux</span>
+                            <span class="tech-tag">Push Notif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge">🌐 شرکتی</span>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="دموی زنده">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" title="کد در گیت‌هاب">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder corporate">
+                            <i class="fas fa-building"></i>
+                            <span>سایت شرکتی</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">وبسایت شرکتی چندزبانه</h3>
+                        <p class="project-description">سایت شرکتی با CMS سفارشی، سیستم بلاگ، فرم‌های پیشرفته و پنل مدیریت محتوا</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">WordPress</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">ACF</span>
+                            <span class="tech-tag">i18n</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">04</span>
+                    <span class="title-text">در تماس <span class="highlight">باشیم</span></span>
+                </h2>
+                <p class="section-subtitle">بیا با هم پروژه‌های خفن بسازیم!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>ایمیل</h3>
+                            <a href="mailto:parham.mobaraki.coding@gmail.com" class="contact-link">
+                                parham.mobaraki.coding@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>شماره تماس</h3>
+                            <a href="tel:+989387853165" class="contact-link">
+                                ۰۹۳۸۷۸۵۳۱۶۵
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>گیت‌هاب</h3>
+                            <a href="https://github.com/parhammobaraki" class="contact-link" target="_blank">
+                                github.com/parhammobaraki
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>لینکدین</h3>
+                            <a href="https://linkedin.com/in/parhammobaraki" class="contact-link" target="_blank">
+                                linkedin.com/in/parhammobaraki
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="نام شما" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="ایمیل شما" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="پیام شما..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            ارسال پیام
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-code">&lt;/&gt;</span>
+                    <span class="logo-text">Parham<span class="logo-highlight">Mobaraki</span></span>
+                </div>
+                
+                <p class="footer-quote">"کدها زبان من هستند، بیا با هم داستان جدیدی بنویسیم!"</p>
+                
+                <div class="footer-social">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>© ۲۰۲۴ - ساخته شده با <i class="fas fa-heart"></i> توسط Parham Mobaraki</p>
+                    <p class="footer-love">کدها رو دوست دارم!</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
